@@ -35,9 +35,9 @@ Customer retention is typically more cost-effective than acquisition. This proje
 
 ```text
 ecommerce-customer-churn-prediction/
-├── churn_prediction.ipynb          # End-to-end EDA, feature engineering, tuning & export
+                                    # End-to-end EDA, feature engineering, tuning & export
 ├── ecommerce_churn.csv             # Input dataset (5,630 rows x 20 columns)
-├── churn_model_ecommerce.joblib    # Saved tuned sklearn pipeline
+                                    # Saved tuned sklearn pipeline
 ├── top_25_at_risk_customers.csv    # Highest churn-probability records from test split
 ├── requirements.txt                # Python dependencies
 ├── .gitignore                      # Ignored cache/editor files
